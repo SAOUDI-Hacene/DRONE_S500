@@ -42,3 +42,13 @@ All configuration and motor tests must follow appropriate safety procedures. Pro
 Hacene Saoudi  
 Robotics and Intelligent Systems  
 USTHB — Algeria
+## Drone S500 — avancement
+
+- `jalon2/` : dossier de conception et architecture (Jalon 2, échéance 20/12/2026)
+- `jalon3/` : réalisation du prototype (Jalon 3, échéance 28/02/2027)
+  - `JOURNAL.md` : journal technique (problèmes, solutions, décisions)
+  - `TESTS.md` : tests par sous-ensemble
+  - `NOTE_AVANCEMENT.md` : note d'avancement
+  - `photos/`, `params/`, `logs/` : preuves (photos, fichiers `.param`, journaux de vol)
+
+Matériel : cadre S500, Pixhawk 2.4.8 (ArduPilot / ArduCopter), 4 moteurs 1000 KV, ESC 30 A, hélices 1045, LiPo 3S 2500 mAh, FlySky FS-i6X + FS-iA6B, power board PM07, GPS M8N. Station sol : Mission Planner (liaison USB).
