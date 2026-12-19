@@ -125,3 +125,12 @@ The current confirmed hardware list does not include a lidar, rangefinder, depth
 ## 6. Acceptance status
 
 **Status: PROPOSED — NOT PHYSICALLY VERIFIED.** No connection in this document is certified as assembled or tested. Record measured voltages, photos, parameter files and test outcomes in `jalon3/TESTS.md` and `jalon3/JOURNAL.md` only after the corresponding real-world check.
+
+
+## 7. Technical references
+
+- [Holybro PM07 Quick Start Guide](https://docs.holybro.com/power-module-and-pdb/power-module/pm07-quick-start-guide) — PM07 function, regulated output, ports and current notes.
+- [Holybro PM07 product specifications](https://holybro.com/products/pixhawk-4-power-module-pm07) — published input/output and preinstalled lead ratings; verify against the exact board revision in hand.
+- [ArduPilot: Powering the Pixhawk](https://docs.ardupilot.org/copter/docs/common-powering-the-pixhawk.html) — power-module and servo-rail principles.
+- [ArduPilot: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html) — motor order, signal/ground and propeller-off test guidance.
+- [FlySky FS-iA6B specifications](https://www.flysky-eu.com/en/rc-receiver/fs-ia6b) — receiver output protocols and supply range.
