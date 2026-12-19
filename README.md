@@ -11,6 +11,18 @@ Design, integration and validation of an S500 quadcopter using a Pixhawk 2.4.8 f
 - Validate the basic ArduPilot flight modes and failsafes.
 - Develop autonomous navigation capabilities in a later, separately documented stage.
 
+
+## 3. Milestone 3 — Physical realisation
+
+The project owner confirms that the S500 was physically assembled and completed a successful flight. The assembly photograph is included in the standalone milestone report supplied for academic review. The repository report records the owner-confirmed result and clearly distinguishes it from tests for which logs or measurements are not yet available.
+
+- [Physical realisation and flight validation report](jalon3/REALISATION_REPORT.md)
+- [Subsystem test record](jalon3/TESTS.md)
+- [Hardware wiring plan](hardware/WIRING.md)
+- [System architecture](docs/SYSTEM_ARCHITECTURE.md)
+
+> Evidence status: the photograph and formatted PDF have not yet been committed as binary assets in this repository. The report above documents the evidence and reported outcome without presenting an unavailable repository attachment as uploaded.
+
 ## 2. Hardware inventory
 
 | Function | Component | Status / note |
