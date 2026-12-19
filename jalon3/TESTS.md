@@ -13,8 +13,8 @@
 
 | # | Subsystem | Objective / acceptance criterion | Result / measurement | Date | Evidence | Status |
 |---|---|---|---|---|---|---|
-| 1 | Power system | Verify battery condition and voltage; verify regulated Pixhawk supply and compare Mission Planner voltage with multimeter after safe wiring is confirmed | | | | To do |
-| 2 | Radio (FS-i6X + receiver; model to confirm) | Calibrate radio; verify roll, pitch, yaw, throttle and flight-mode switch; verify channel direction and failsafe setup | | | | To do |
+| 1 | Power system | Verify battery condition, battery-path current rating, PM07 revision, regulated Pixhawk supply and compare Mission Planner voltage with multimeter after safe wiring is confirmed | | | | To do |
+| 2 | Radio (FS-i6X + FS-iA6B listed) | First verify a safe receiver/servo-rail 5 V supply and avoid parallel BECs; then calibrate roll, pitch, yaw, throttle, mode switch and failsafe | | | | To do |
 | 3 | Motors and ESCs | With propellers removed: verify motor numbering, rotation direction against the selected ArduPilot Quad X frame, ESC response and calibration procedure | | | | To do |
 | 4 | GPS and compass | Verify GPS detection, satellite reception and compass calibration; check orientation and interference | | | | To do |
 | 5 | Stabilize flight | Controlled low-altitude test; verify stable attitude and pilot control | | | | To do |
