@@ -26,7 +26,7 @@ No subsystem test is marked as passed in this report until the test has actually
 
 Older repository text listed a 2500 mAh battery; this has been updated to the latest user-confirmed 3300 mAh specification. The power-path description also needs physical verification: the earlier journal described a PM07-to-Pixhawk POWER connection, while the latest user description says the battery is connected to the PDB only.
 
-## 4. Remaining work
+## 4. Current technical limitations\n\nThe confirmed inventory does not yet include an obstacle sensor (lidar/rangefinder/depth camera) or an onboard companion computer. Obstacle detection and avoidance are therefore not implemented and must not be claimed as demonstrated. The PM07-to-Pixhawk connector/pinout, battery lead current rating and receiver power source also remain verification gates. See [WIRING.md](../hardware/WIRING.md).\n\n## 5. Remaining work
 
 1. Photograph and identify the battery, PDB/PM07 and Pixhawk power wiring.
 2. Verify regulated Pixhawk supply voltage and polarity before connecting power.
@@ -34,7 +34,7 @@ Older repository text listed a 2500 mAh battery; this has been updated to the la
 4. Record evidence and results in TESTS.md, JOURNAL.md, photos/, params/ and logs/.
 5. Proceed to controlled flight tests only after the ground checks and safety review pass.
 
-## 5. Evidence
+## 6. Evidence
 
 - Photos: [photos/](photos/)
 - Parameter backups: [params/](params/)
