@@ -2,26 +2,28 @@
 
 ## General safety rules
 
-- **Remove all propellers for tests 1–4.**
+- **Remove all propellers for bench tests.**
 - Secure the airframe before bench checks.
 - Do not connect raw 3S battery voltage directly to the Pixhawk POWER input.
 - Verify the regulated supply, polarity and connector pinout before powering the flight controller.
-- Perform flight tests only after ground checks pass, in a suitable legal area, with a competent pilot and a verified failsafe.
-- Attach evidence (photo, Mission Planner screenshot, parameter file or log) in `photos/`, `params/` or `logs/`.
+- Flight tests must be conducted in a suitable legal area, with a competent pilot and a verified failsafe.
+- Keep supporting evidence (photos, Mission Planner screenshots, parameter files and logs) in the relevant evidence folders.
 
 ## Test record
 
 | # | Subsystem | Objective / acceptance criterion | Result / measurement | Date | Evidence | Status |
 |---|---|---|---|---|---|---|
-| 1 | Power system | Verify battery condition, battery-path current rating, PM07 revision, regulated Pixhawk supply and compare Mission Planner voltage with multimeter after safe wiring is confirmed | | | | To do |
-| 2 | Radio (FS-i6X + FS-iA6B listed) | First verify a safe receiver/servo-rail 5 V supply and avoid parallel BECs; then calibrate roll, pitch, yaw, throttle, mode switch and failsafe | | | | To do |
-| 3 | Motors and ESCs | With propellers removed: verify motor numbering, rotation direction against the selected ArduPilot Quad X frame, ESC response and calibration procedure | | | | To do |
-| 4 | GPS and compass | Verify GPS detection, satellite reception and compass calibration; check orientation and interference | | | | To do |
-| 5 | Stabilize flight | Controlled low-altitude test; verify stable attitude and pilot control | | | | To do |
-| 6 | AltHold / Loiter | Verify altitude hold, then position hold under suitable GPS and environmental conditions | | | | To do |
-| 7 | Failsafe | Verify configured radio-loss behavior in a controlled test; document low-battery failsafe only if safely tested | | | | To do |
-| 8 | Auto mission / RTL | Verify a conservative waypoint mission and Return-to-Launch behavior only after prior tests pass | | | | To do |
+| 1 | Power system | Verify battery condition, battery-path current rating, PM07 revision, regulated Pixhawk supply and compare Mission Planner voltage with a multimeter | Not documented in this repository | — | — | To do |
+| 2 | Radio (FS-i6X + FS-iA6B listed) | Verify safe receiver/servo-rail 5 V supply; calibrate roll, pitch, yaw, throttle, mode switch and failsafe | Not documented in this repository | — | — | To do |
+| 3 | Motors and ESCs | With propellers removed: verify motor numbering, rotation direction against selected ArduPilot frame, ESC response and calibration | Not documented in this repository | — | — | To do |
+| 4 | GPS and compass | Verify GPS detection, satellite reception, compass calibration and orientation | Not documented in this repository | — | — | To do |
+| 5 | Flight test | Demonstrate controlled flight and stable pilot control | **Reported successful by the project owner; quantitative flight data not supplied** | — | Owner confirmation; assembly photo is documented separately | Reported successful |
+| 6 | AltHold / Loiter | Verify altitude hold and position hold under suitable conditions | Not separately documented | — | — | To do |
+| 7 | Failsafe | Verify configured radio-loss and low-battery failsafe behavior in controlled tests | Not documented | — | — | To do |
+| 8 | Auto mission / RTL | Verify waypoint mission and Return-to-Launch after prior safety checks | Not documented | — | — | To do |
 
-Allowed status values: `To do`, `In progress`, `Passed`, `Failed`.
+## Interpretation
 
-A test is **Passed** only when the acceptance criterion is met and the evidence field references the corresponding file. Record failures and corrective actions in [JOURNAL.md](JOURNAL.md).
+The project owner confirms that the assembled S500 completed a successful flight. This report records that result as an owner-reported outcome. It does not invent measurements or claim that separate modes, failsafes, endurance or autonomous missions were tested.
+
+For the complete physical realisation summary, see [REALISATION_REPORT.md](REALISATION_REPORT.md). Record future measurements and supporting files here and in [JOURNAL.md](JOURNAL.md).
