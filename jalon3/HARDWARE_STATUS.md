@@ -40,7 +40,7 @@ Before connecting or powering the Pixhawk:
 
 Do not infer a safe power connection from the name PM07 alone. The exact board revision, output and wiring must be verified.
 
-## Evidence log
+## Wiring design\n\nSee [proposed wiring plan](../hardware/WIRING.md) and [system architecture](../docs/SYSTEM_ARCHITECTURE.md). The PM07 is a plausible combined PDB/power-module choice for a 3S pack, but the exact board revision, connector pinout, current path and receiver supply remain verification gates. Do not power up based on the diagram alone.\n\n## Evidence log
 
 | Date | Item inspected | Observation / measurement | Evidence file | Verified by |
 |---|---|---|---|---|
