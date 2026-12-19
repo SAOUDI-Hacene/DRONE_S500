@@ -1,54 +1,26 @@
 # DRONE_S500
-# S500 Quadcopter — Pixhawk 2.4.8
 
-## Project Overview
+Design, build and test of an S500-frame quadcopter with a Pixhawk 2.4.8 flight controller, running ArduPilot (ArduCopter) and configured with Mission Planner.
 
-This project focuses on the assembly, configuration, and validation of an S500 quadcopter using a Pixhawk 2.4.8 flight controller and ArduPilot.
+## Hardware
 
-## Hardware Components
+| Function | Component |
+|---|---|
+| Frame | S500 (500 mm class) |
+| Flight controller | Pixhawk 2.4.8 (combo with GPS M8N, buzzer, safety switch) |
+| Power distribution | PM07 power board |
+| Propulsion | 4 brushless motors, 1000 KV, 1045 propellers |
+| ESCs | 4 ESCs, 30 A |
+| Battery | LiPo 3S, 2500 mAh |
+| Radio | FlySky FS-i6X + FS-iA6B receiver |
+| Ground station | Mission Planner (USB link, no telemetry radio) |
 
-- S500 quadcopter frame
-- Pixhawk 2.4.8 flight controller
-- FlySky FS-i6X transmitter
-- FlySky FS-iA6B receiver
-- 4 × 1000KV brushless motors
-- 4 × 30A ESCs
-- 3S LiPo battery — 11.1V, 3300mAh, 35C
+## Repository contents
 
-## Project Objectives
-
-- Assemble and inspect the quadcopter.
-- Configure the flight controller using Mission Planner.
-- Calibrate the available sensors and radio controls.
-- Verify motor operation and flight stability.
-- Document safety constraints and validation procedures.
-
-## Documentation
-
-The project specifications, hardware inventory, constraints, validation criteria, and preliminary schedule are available in:
-
-`Project_Specifications_S500_Pixhawk.pdf`
-
-## Current Limitations
-
-The current hardware inventory does not establish autonomous obstacle detection or avoidance capabilities. These functions are outside the validated scope of this document.
-
-## Safety
-
-All configuration and motor tests must follow appropriate safety procedures. Propellers must be removed during ground configuration and motor testing.
-
-## Author
-
-Hacene Saoudi  
-Robotics and Intelligent Systems  
-USTHB — Algeria
-## Drone S500 — avancement
-
-- `jalon2/` : dossier de conception et architecture (Jalon 2, échéance 20/12/2026)
-- `jalon3/` : réalisation du prototype (Jalon 3, échéance 28/02/2027)
-  - `JOURNAL.md` : journal technique (problèmes, solutions, décisions)
-  - `TESTS.md` : tests par sous-ensemble
-  - `NOTE_AVANCEMENT.md` : note d'avancement
-  - `photos/`, `params/`, `logs/` : preuves (photos, fichiers `.param`, journaux de vol)
-
-Matériel : cadre S500, Pixhawk 2.4.8 (ArduPilot / ArduCopter), 4 moteurs 1000 KV, ESC 30 A, hélices 1045, LiPo 3S 2500 mAh, FlySky FS-i6X + FS-iA6B, power board PM07, GPS M8N. Station sol : Mission Planner (liaison USB).
+- `jalon2/` : Milestone 2 deliverable &mdash; design and architecture dossier (due 20 Dec 2026)
+  - `Design_and_Architecture_Dossier_S500_Drone.pdf`
+- `jalon3/` : Milestone 3 deliverable &mdash; hardware prototype (due 28 Feb 2027), no simulation
+  - `JOURNAL.md` &mdash; technical journal (issues, solutions, decisions)
+  - `TESTS.md` &mdash; subsystem test log
+  - `NOTE_AVANCEMENT.md` &mdash; progress note
+  - `photos/`, `params/`, `logs/` &mdash; evidence (photos, `.param` files, flight logs)

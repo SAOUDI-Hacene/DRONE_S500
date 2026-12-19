@@ -1,20 +1,20 @@
-# Journal technique — Drone S500
+# Technical Journal — S500 Drone
 
-Format : date · problème / constat · solution · décision.
+Format: date - issue / observation - solution - decision.
 
 ## 2026-12-19
 
-- **Décision** : pas de simulation pour le Jalon 3 ; le prototype matériel (drone monté) est la réalisation présentée.
-- **Configuration confirmée** : ArduPilot (ArduCopter), ESC 30 A, batterie LiPo 3S 2500 mAh, radio FlySky FS-i6X + FS-iA6B.
-- **Constat** : pas de radio de télémétrie ; la liaison avec Mission Planner se fait par câble USB, au sol.
-- **Constat** : la power board PM07 (vendue pour Pixhawk 4 / 5X / 6X) est reliée directement au port POWER du Pixhawk 2.4.8 et le système démarre correctement.
-  - À faire : comparer la tension affichée par Mission Planner avec un multimètre ; ajuster `BATT_VOLT_MULT` (et `BATT_AMP_PERVLT`) si l'écart est notable.
+- **Decision**: no simulation for Milestone 3; the assembled hardware prototype is the deliverable presented.
+- **Confirmed configuration**: ArduPilot (ArduCopter), 30 A ESCs, LiPo 3S 2500 mAh battery, FlySky FS-i6X + FS-iA6B radio.
+- **Observation**: no telemetry radio; the link to Mission Planner is by USB cable, ground only.
+- **Observation**: the PM07 power board (sold for Pixhawk 4 / 5X / 6X) is wired directly to the Pixhawk 2.4.8 POWER port and the system starts correctly.
+  - To do: compare the voltage shown in Mission Planner with a multimeter reading; adjust `BATT_VOLT_MULT` (and `BATT_AMP_PERVLT`) if the gap is significant.
 
-<!-- Copier le modèle ci-dessous pour chaque nouvelle entrée -->
+<!-- Copy the template below for each new entry -->
 
-## AAAA-MM-JJ
+## YYYY-MM-DD
 
-- **Constat / problème** :
-- **Solution** :
-- **Décision** :
-- **Preuve** (photo, log, fichier .param) :
+- **Observation / issue**:
+- **Solution**:
+- **Decision**:
+- **Evidence** (photo, log, .param file):

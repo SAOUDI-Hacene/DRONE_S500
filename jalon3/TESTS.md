@@ -1,16 +1,16 @@
-# Tests par sous-ensemble
+# Subsystem Tests
 
-Hélices **retirées** pour les tests 1 à 4. Ajouter pour chaque test une preuve (photo, capture Mission Planner ou log) dans `photos/` ou `logs/`.
+Propellers **removed** for tests 1 to 4. Attach evidence (photo, Mission Planner screenshot or log) in `photos/` or `logs/` for each test.
 
-| N° | Sous-ensemble | Objectif | Résultat | Date | Preuve | Statut |
+| # | Subsystem | Objective | Result | Date | Evidence | Status |
 |---|---|---|---|---|---|---|
-| 1 | Alimentation (batterie 3S, PM07) | Tension de batterie correcte dans Mission Planner (comparée au multimètre) | | | | À faire |
-| 2 | Radio (FS-i6X + FS-iA6B) | Calibration radio, 4 axes et interrupteurs de modes détectés | | | | À faire |
-| 3 | Moteurs et ESC | Ordre 1 à 4 et sens de rotation corrects (Quad X), calibration des ESC | | | | À faire |
-| 4 | GPS et compas | Fix GPS obtenu, compas calibré | | | | À faire |
-| 5 | Vol stationnaire (Stabilize) | Décollage court, vol stable à faible hauteur | | | | À faire |
-| 6 | Maintien d'altitude et de position | AltHold puis Loiter | | | | À faire |
-| 7 | Failsafe | Réaction à la perte radio (et batterie faible si testée) | | | | À faire |
-| 8 | Mission automatique | Waypoints simples en Auto, puis RTL (si possible) | | | | À faire |
+| 1 | Power (3S battery, PM07) | Battery voltage in Mission Planner matches a multimeter reading | | | | To do |
+| 2 | Radio (FS-i6X + FS-iA6B) | Radio calibration, 4 axes and mode switches detected | | | | To do |
+| 3 | Motors and ESCs | Correct order 1 to 4 and rotation direction (Quad X), ESC calibration | | | | To do |
+| 4 | GPS and compass | GPS fix obtained, compass calibrated | | | | To do |
+| 5 | Hover flight (Stabilize) | Short takeoff, stable low hover | | | | To do |
+| 6 | Altitude and position hold | AltHold then Loiter | | | | To do |
+| 7 | Failsafe | Reaction to radio loss (and low battery if tested) | | | | To do |
+| 8 | Automatic mission | Simple waypoints in Auto, then RTL (if possible) | | | | To do |
 
-Statut : À faire / En cours / Validé / Échec.
+Status: To do / In progress / Passed / Failed.
