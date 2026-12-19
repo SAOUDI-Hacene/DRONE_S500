@@ -1,16 +1,27 @@
-# Subsystem Tests
+# Subsystem Tests — Milestone 3
 
-Propellers **removed** for tests 1 to 4. Attach evidence (photo, Mission Planner screenshot or log) in `photos/` or `logs/` for each test.
+## General safety rules
 
-| # | Subsystem | Objective | Result | Date | Evidence | Status |
+- **Remove all propellers for tests 1–4.**
+- Secure the airframe before bench checks.
+- Do not connect raw 3S battery voltage directly to the Pixhawk POWER input.
+- Verify the regulated supply, polarity and connector pinout before powering the flight controller.
+- Perform flight tests only after ground checks pass, in a suitable legal area, with a competent pilot and a verified failsafe.
+- Attach evidence (photo, Mission Planner screenshot, parameter file or log) in `photos/`, `params/` or `logs/`.
+
+## Test record
+
+| # | Subsystem | Objective / acceptance criterion | Result / measurement | Date | Evidence | Status |
 |---|---|---|---|---|---|---|
-| 1 | Power (3S battery, PM07) | Battery voltage in Mission Planner matches a multimeter reading | | | | To do |
-| 2 | Radio (FS-i6X + FS-iA6B) | Radio calibration, 4 axes and mode switches detected | | | | To do |
-| 3 | Motors and ESCs | Correct order 1 to 4 and rotation direction (Quad X), ESC calibration | | | | To do |
-| 4 | GPS and compass | GPS fix obtained, compass calibrated | | | | To do |
-| 5 | Hover flight (Stabilize) | Short takeoff, stable low hover | | | | To do |
-| 6 | Altitude and position hold | AltHold then Loiter | | | | To do |
-| 7 | Failsafe | Reaction to radio loss (and low battery if tested) | | | | To do |
-| 8 | Automatic mission | Simple waypoints in Auto, then RTL (if possible) | | | | To do |
+| 1 | Power system | Verify battery condition and voltage; verify regulated Pixhawk supply and compare Mission Planner voltage with multimeter after safe wiring is confirmed | | | | To do |
+| 2 | Radio (FS-i6X + receiver; model to confirm) | Calibrate radio; verify roll, pitch, yaw, throttle and flight-mode switch; verify channel direction and failsafe setup | | | | To do |
+| 3 | Motors and ESCs | With propellers removed: verify motor numbering, rotation direction against the selected ArduPilot Quad X frame, ESC response and calibration procedure | | | | To do |
+| 4 | GPS and compass | Verify GPS detection, satellite reception and compass calibration; check orientation and interference | | | | To do |
+| 5 | Stabilize flight | Controlled low-altitude test; verify stable attitude and pilot control | | | | To do |
+| 6 | AltHold / Loiter | Verify altitude hold, then position hold under suitable GPS and environmental conditions | | | | To do |
+| 7 | Failsafe | Verify configured radio-loss behavior in a controlled test; document low-battery failsafe only if safely tested | | | | To do |
+| 8 | Auto mission / RTL | Verify a conservative waypoint mission and Return-to-Launch behavior only after prior tests pass | | | | To do |
 
-Status: To do / In progress / Passed / Failed.
+Allowed status values: `To do`, `In progress`, `Passed`, `Failed`.
+
+A test is **Passed** only when the acceptance criterion is met and the evidence field references the corresponding file. Record failures and corrective actions in [JOURNAL.md](JOURNAL.md).
