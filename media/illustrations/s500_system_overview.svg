@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">DRONE_S500 system concept illustration</title>
+<desc id="desc">Original vector engineering illustration of an S500 quadcopter layout, with Pixhawk 2.4.8, PM07 power module, four ESCs and motors, GPS compass, FlySky receiver and ground station. Conceptual only, not a physical photograph.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b2e"/><stop offset="1" stop-color="#172b45"/></linearGradient>
+  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9bacb"/><stop offset="1" stop-color="#50657e"/></linearGradient>
+  <style>
+    .h{font:700 34px Arial,sans-serif;fill:#f4f7fb}.sub{font:18px Arial,sans-serif;fill:#a9bbcf}.label{font:700 17px Arial,sans-serif;fill:#f3f6fa}.small{font:14px Arial,sans-serif;fill:#c4d0dd}.tiny{font:12px Arial,sans-serif;fill:#c4d0dd}.wire{stroke:#e9b44c;stroke-width:7;fill:none;stroke-linecap:round}.sig{stroke:#65c4df;stroke-width:4;fill:none;stroke-dasharray:10 8}.motor{fill:#202d40;stroke:#c5d1de;stroke-width:4}.box{fill:#1e3552;stroke:#52708e;stroke-width:2}.warn{fill:#4a321c;stroke:#c18a3b;stroke-width:2}
+  </style>
+</defs>
+<rect width="1400" height="900" rx="28" fill="url(#bg)"/>
+<text x="70" y="76" class="h">DRONE_S500 — SYSTEM OVERVIEW</text>
+<text x="70" y="112" class="sub">S500 · Pixhawk 2.4.8 · ArduCopter · Conceptual engineering illustration</text>
+<g transform="translate(0,10)">
+  <path d="M700 435 L475 210 M700 435 L925 210 M700 435 L475 660 M700 435 L925 660" stroke="url(#frame)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M700 435 L475 210 M700 435 L925 210 M700 435 L475 660 M700 435 L925 660" stroke="#d4e0ec" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <circle cx="475" cy="210" r="72" class="motor"/><circle cx="925" cy="210" r="72" class="motor"/><circle cx="475" cy="660" r="72" class="motor"/><circle cx="925" cy="660" r="72" class="motor"/>
+  <circle cx="475" cy="210" r="15" fill="#65c4df"/><circle cx="925" cy="210" r="15" fill="#e9b44c"/><circle cx="475" cy="660" r="15" fill="#e9b44c"/><circle cx="925" cy="660" r="15" fill="#65c4df"/>
+  <path d="M414 150 Q475 112 536 150 M864 150 Q925 112 986 150 M414 720 Q475 758 536 720 M864 720 Q925 758 986 720" fill="none" stroke="#91a7bd" stroke-width="10" stroke-linecap="round"/>
+  <rect x="590" y="340" width="220" height="190" rx="26" fill="#263d59" stroke="#9fb2c7" stroke-width="4"/>
+  <rect x="635" y="385" width="130" height="100" rx="12" fill="#142438" stroke="#65c4df" stroke-width="3"/>
+  <text x="700" y="425" text-anchor="middle" class="label">PIXHAWK</text><text x="700" y="451" text-anchor="middle" class="small">2.4.8</text>
+  <circle cx="700" cy="320" r="30" fill="#213f5c" stroke="#9fb2c7" stroke-width="3"/>
+  <path d="M700 295 L700 270" stroke="#e9b44c" stroke-width="5"/><text x="700" y="252" text-anchor="middle" class="small">GPS / compass*</text>
+  <rect x="620" y="555" width="160" height="74" rx="12" class="box"/><text x="700" y="585" text-anchor="middle" class="label">PM07</text><text x="700" y="609" text-anchor="middle" class="tiny">Power + PDB*</text>
+  <path d="M700 530 L700 555" class="wire"/>
+  <rect x="365" y="315" width="120" height="58" rx="10" class="box"/><text x="425" y="350" text-anchor="middle" class="label">ESC 3</text>
+  <rect x="915" y="315" width="120" height="58" rx="10" class="box"/><text x="975" y="350" text-anchor="middle" class="label">ESC 1</text>
+  <rect x="365" y="520" width="120" height="58" rx="10" class="box"/><text x="425" y="555" text-anchor="middle" class="label">ESC 2</text>
+  <rect x="915" y="520" width="120" height="58" rx="10" class="box"/><text x="975" y="555" text-anchor="middle" class="label">ESC 4</text>
+  <path d="M620 590 L485 345 M780 590 L915 345 M620 590 L485 550 M780 590 L915 550" class="wire" opacity=".7"/>
+  <path d="M635 435 L485 345 M765 435 L915 345 M635 465 L485 550 M765 465 L915 550" class="sig"/>
+  <text x="475" y="105" text-anchor="middle" class="label">M3 · CW*</text><text x="925" y="105" text-anchor="middle" class="label">M1 · CCW*</text>
+  <text x="475" y="770" text-anchor="middle" class="label">M2 · CCW*</text><text x="925" y="770" text-anchor="middle" class="label">M4 · CW*</text>
+</g>
+<rect x="70" y="820" width="1260" height="48" rx="12" class="warn"/>
+<text x="95" y="850" class="small">* Conceptual layout only. Verify PM07 revision, connector pinouts, receiver rail power and ArduCopter motor order before wiring. Not a real aircraft photo.</text>
+<text x="70" y="155" class="tiny">Original vector illustration · component placement is schematic, not to scale.</text>
+</svg>
