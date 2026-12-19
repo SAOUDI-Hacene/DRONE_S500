@@ -30,7 +30,7 @@ Design, integration and validation of an S500 quadcopter using a Pixhawk 2.4.8 f
 
 **Power note:** Do not connect raw battery voltage directly to the Pixhawk POWER input. Verify the actual power module/regulator, output voltage, polarity and wiring against the Pixhawk documentation before energizing the flight controller.
 
-## 3. Repository structure
+## 3. Engineering documentation\n\n- [System architecture](docs/SYSTEM_ARCHITECTURE.md)\n- [Proposed hardware wiring plan](hardware/WIRING.md) — proposed only; electrical verification required before power-up.\n- [Original vector system illustration](media/illustrations/s500_system_overview.svg) — conceptual artwork, not a real prototype photograph.\n- [Media policy](media/README.md) — distinguishes illustrative artwork from test evidence.\n\n## 4. Repository structure
 
 - `jalon2/` — Milestone 2 design and architecture dossier.
 - `jalon3/JOURNAL.md` — dated technical observations, decisions and issues.
@@ -43,7 +43,7 @@ Design, integration and validation of an S500 quadcopter using a Pixhawk 2.4.8 f
 
 The PDF files at the repository root are retained as originally uploaded. The Milestone 2 dossier is also retained under `jalon2/`.
 
-## 4. Milestone 3 workflow
+## 5. Milestone 3 workflow
 
 1. Inspect the power path and verify voltage safely.
 2. Calibrate and verify the radio system.
@@ -54,7 +54,7 @@ The PDF files at the repository root are retained as originally uploaded. The Mi
 
 **Safety:** Propellers must be removed for bench tests 1–4. Flight tests require a suitable legal test area, a pre-flight checklist, a reliable failsafe configuration and an experienced pilot able to take over. Never treat a planned test as passed until evidence has been recorded.
 
-## 5. Documentation rules
+## 6. Documentation rules
 
 - Use `To do`, `In progress`, `Passed` or `Failed` in the test log.
 - A test may be marked `Passed` only when its acceptance criterion is met and evidence is referenced.
